@@ -43,7 +43,7 @@ A first look at what's next. A sample, not the full set:
 | **📱 Telegram** (illustration with real bot output) | |
 | ![Telegram](assets/media/next/telegram.png) | |
 
-👉 **[Request early access](https://github.com/somu-analyst/WallStreet_Agentic_TradeOps/issues/new?template=early-access.yml)** · [Teaser video (MP4, 20 s)](assets/media/next/teaser.mp4)
+👉 **[Try the live demo](https://tradeops-nextgen.onrender.com)** · 👉 **[Request early access](https://github.com/somu-analyst/WallStreet_Agentic_TradeOps/issues/new?template=early-access.yml)** · [Teaser video (MP4, 20 s)](assets/media/next/teaser.mp4)
 
 <sub>Real market data. For information only, not investment advice.</sub>
 
